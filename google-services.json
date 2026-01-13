@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1042457013728",
+    "project_id": "hmif-ummi-app",
+    "storage_bucket": "hmif-ummi-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1042457013728:android:e9a0a55a381261481fcf85",
+        "android_client_info": {
+          "package_name": "com.primappratama.HMIFApps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGKPrhpgviKx8Ij2B7UR-Pf5COqm2wBtI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

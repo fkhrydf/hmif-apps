@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "HMIF-Apps",
+    "slug": "HMIF-Apps",
+    "primaryColor": "#000000",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/hmif-logo.png",
+    "scheme": "hmifapps",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/hmif-logo.png",
+      "resizeMode": "contain",
+      "textColor": "#D4AF37",
+      "backgroundColor": "#0F172A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.primappratama.HMIFApps",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/hmif-logo.png",
+        "backgroundColor": "#0F172A"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.primappratama.HMIFApps"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/hmif-logo.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-web-browser",
+      "@react-native-community/datetimepicker"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "75e9880a-47f9-4c4b-b43e-0f0f3662fe4c"
+      }
+    },
+    "owner": "primappratama"
+  }
+}
